@@ -135,7 +135,7 @@ ed25519-dalek = { version = "3", features = ["rand_core"] }
 rand = "0.8"
 sha2 = "0.10"
 base64 = "0.23"
-curve25519-dalek = { version = "4", features = ["rand_core"] }
+curve25519-dalek = { version = "5", features = ["rand_core"] }
 
 # Serialisation
 serde = { version = "1", features = ["derive"] }
