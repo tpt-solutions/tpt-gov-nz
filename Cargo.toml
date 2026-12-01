@@ -162,7 +162,7 @@ anyhow = "1"
 thiserror = "2"
 
 # JWT
-jsonwebtoken = "9"
+jsonwebtoken = "12"
 
 # Time
 chrono = { version = "0.4", features = ["serde"] }
