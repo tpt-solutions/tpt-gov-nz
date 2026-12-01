@@ -144,8 +144,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       xml-crypto:
-        specifier: ^6.0.0
-        version: 6.1.2
+        specifier: ^6.4.0
+        version: 6.4.0
       xpath:
         specifier: ^0.0.36
         version: 0.0.36
@@ -2534,8 +2534,8 @@ packages:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
     engines: {node: '>=0.10.0'}
 
-  xml-crypto@6.1.2:
-    resolution: {integrity: sha512-leBOVQdVi8FvPJrMYoum7Ici9qyxfE4kVi+AkpUoYCSXaQF4IlBm1cneTK9oAxR61LpYxTx7lNcsnBIeRpGW2w==}
+  xml-crypto@6.4.0:
+    resolution: {integrity: sha512-d21ModhBO/+QWWAmOjyDeQJuHNmsR/HtOxyBchiTbKfGNKuHYwQNd+SlLhwyyrwoAGLp4Qc6BQ7nAtnM47dHSQ==}
     engines: {node: '>=16'}
 
   xpath@0.0.33:
@@ -5087,7 +5087,7 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  xml-crypto@6.1.2:
+  xml-crypto@6.4.0:
     dependencies:
       '@xmldom/is-dom-node': 1.0.1
       '@xmldom/xmldom': 0.8.15
