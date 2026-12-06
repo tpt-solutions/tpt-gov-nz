@@ -133,7 +133,7 @@ rustls = { version = "0.23", features = ["ring"] }
 # Crypto / identity
 ed25519-dalek = { version = "3", features = ["rand_core"] }
 rand = "0.8"
-sha2 = "0.10"
+sha2 = "0.11"
 base64 = "0.23"
 curve25519-dalek = { version = "4", features = ["rand_core"] }
 
